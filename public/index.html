@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sarkari Madad</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Sarkari Madad</h1>
+    <p id="tagline">Tell me about yourself. I will find government schemes for you.</p>
+    <small id="status"></small>
+  </header>
+
+  <main>
+    <div id="langs" class="chips" role="group" aria-label="Language">
+      <button data-lang="te">తెలుగు</button>
+      <button data-lang="hi">हिन्दी</button>
+      <button data-lang="en" class="active">English</button>
+      <button data-lang="auto">Auto</button>
+    </div>
+
+    <button id="mic" aria-label="Tap to speak">🎤</button>
+    <p id="hint">Tap the mic and speak</p>
+    <p id="live"></p>
+
+    <div id="transcript" aria-live="polite"></div>
+    <div id="results"></div>
+
+    <form id="typeForm">
+      <input id="typeBox" type="text" autocomplete="off"
+             placeholder="Or type here: I am 62, widow, farmer, 2 acres">
+      <button type="submit" id="sendBtn">Send</button>
+    </form>
+
+    <div id="demo">
+      <p><strong>Demo mode</strong> (works without a mic)</p>
+      <button class="demoBtn" data-i="0">62-year-old widow farmer</button>
+      <button class="demoBtn" data-i="1">19-year-old student</button>
+      <button class="demoBtn" data-i="2">Worker without ration card</button>
+    </div>
+
+    <button id="restart" class="link">Start over</button>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+[
+  {"id":"pmkisan",
+   "name":{"en":"PM-KISAN farmer income support","te":"పీఎం-కిసాన్ రైతు ఆదాయ సహాయం","hi":"पीएम-किसान किसान आय सहायता"},
+   "what":{"en":"Regular yearly money support for farmer families.","te":"రైతు కుటుంబాలకు ప్రతి సంవత్సరం ఆర్థిక సహాయం.","hi":"किसान परिवारों को हर साल आर्थिक सहायता।"},
+   "rule":{"occ":["farmer"],"landMin":0.1},"where":"csc","docs":["aadhaar","land","bank"]},
+
+  {"id":"rythu",
+   "name":{"en":"Telangana farmer investment support (Rythu Bharosa)","te":"తెలంగాణ రైతు పెట్టుబడి సహాయం (రైతు భరోసా)","hi":"तेलंगाना किसान निवेश सहायता (रायतु भरोसा)"},
+   "what":{"en":"State support for farmers for each crop season. Check the current rules.","te":"ప్రతి పంట కాలానికి రైతులకు రాష్ట్ర సహాయం. ప్రస్తుత నియమాలు సరిచూసుకోండి.","hi":"हर फसल सीज़न में किसानों को राज्य सहायता। मौजूदा नियम जाँचें।"},
+   "rule":{"occ":["farmer"],"landMin":0.1},"where":"mandal","docs":["aadhaar","land","bank"]},
+
+  {"id":"pmfby",
+   "name":{"en":"PM Fasal Bima crop insurance","te":"పీఎం ఫసల్ బీమా పంట బీమా","hi":"पीएम फसल बीमा योजना"},
+   "what":{"en":"Insurance that pays if your crop is lost to rain, drought or pests.","te":"వర్షం, కరువు లేదా తెగుళ్ల వల్ల పంట నష్టపోతే బీమా పరిహారం.","hi":"बारिश, सूखे या कीड़ों से फसल खराब होने पर बीमा भुगतान।"},
+   "rule":{"occ":["farmer"],"landMin":0.1},"where":"bank","docs":["aadhaar","land","bank"]},
+
+  {"id":"oldage",
+   "name":{"en":"Old-age pension","te":"వృద్ధాప్య పింఛన్","hi":"वृद्धावस्था पेंशन"},
+   "what":{"en":"Monthly pension for elderly people with low income.","te":"తక్కువ ఆదాయం ఉన్న వృద్ధులకు నెలవారీ పింఛన్.","hi":"कम आय वाले बुज़ुर्गों को मासिक पेंशन।"},
+   "rule":{"minAge":60,"income":true},"where":"mandal","docs":["aadhaar","ration","photo"]},
+
+  {"id":"widow",
+   "name":{"en":"Widow pension","te":"వితంతు పింఛన్","hi":"विधवा पेंशन"},
+   "what":{"en":"Monthly pension for widows.","te":"వితంతువులకు నెలవారీ పింఛన్.","hi":"विधवाओं को मासिक पेंशन।"},
+   "rule":{"widow":true,"gender":"female"},"where":"mandal","docs":["aadhaar","death","ration","bank"]},
+
+  {"id":"disab",
+   "name":{"en":"Disability pension","te":"దివ్యాంగుల పింఛన్","hi":"विकलांगता पेंशन"},
+   "what":{"en":"Monthly pension for persons with disability.","te":"దివ్యాంగులకు నెలవారీ పింఛన్.","hi":"दिव्यांगजनों को मासिक पेंशन।"},
+   "rule":{"disabled":true},"where":"mandal","docs":["aadhaar","disab","income","photo"]},
+
+  {"id":"health",
+   "name":{"en":"Aarogyasri / Ayushman Bharat health cover","te":"ఆరోగ్యశ్రీ / ఆయుష్మాన్ భారత్ ఆరోగ్య బీమా","hi":"आरोग्यश्री / आयुष्मान भारत स्वास्थ्य बीमा"},
+   "what":{"en":"Free treatment in listed hospitals for low-income families.","te":"తక్కువ ఆదాయ కుటుంబాలకు జాబితాలోని ఆసుపత్రుల్లో ఉచిత చికిత్స.","hi":"कम आय वाले परिवारों को सूचीबद्ध अस्पतालों में मुफ़्त इलाज।"},
+   "rule":{"income":true},"where":"mandal","docs":["aadhaar","ration"]},
+
+  {"id":"rationcard",
+   "name":{"en":"New ration card","te":"కొత్త రేషన్ కార్డు","hi":"नया राशन कार्ड"},
+   "what":{"en":"A ration card gives cheap grain and is needed for many other schemes.","te":"రేషన్ కార్డుతో తక్కువ ధరకు బియ్యం, ఇంకా చాలా పథకాలకు ఇది అవసరం.","hi":"राशन कार्ड से सस्ता अनाज मिलता है और कई योजनाओं के लिए ज़रूरी है।"},
+   "rule":{"noRation":true},"where":"mandal","docs":["aadhaar","address","photo"]},
+
+  {"id":"scholar",
+   "name":{"en":"Post-matric scholarship","te":"పోస్ట్ మెట్రిక్ స్కాలర్‌షిప్","hi":"पोस्ट-मैट्रिक छात्रवृत्ति"},
+   "what":{"en":"Help with college fees for students from eligible low-income families.","te":"అర్హత ఉన్న తక్కువ ఆదాయ కుటుంబాల విద్యార్థులకు కాలేజీ ఫీజు సహాయం.","hi":"पात्र कम आय वाले परिवारों के छात्रों को कॉलेज फीस में मदद।"},
+   "rule":{"occ":["student"],"income":true},"where":"college","docs":["aadhaar","caste","income","marks","bank"]},
+
+  {"id":"eshram",
+   "name":{"en":"e-Shram card for unorganised workers","te":"అసంఘటిత కార్మికుల ఈ-శ్రమ్ కార్డు","hi":"असंगठित श्रमिकों के लिए ई-श्रम कार्ड"},
+   "what":{"en":"Free registration that gives accident insurance and access to worker schemes.","te":"ఉచిత నమోదు; ప్రమాద బీమా మరియు కార్మిక పథకాలకు అర్హత.","hi":"मुफ़्त पंजीकरण; दुर्घटना बीमा और श्रमिक योजनाओं का लाभ।"},
+   "rule":{"occ":["worker"],"minAge":16,"maxAge":59},"where":"csc","docs":["aadhaar","bank","mobile"]},
+
+  {"id":"shramyogi",
+   "name":{"en":"PM Shram Yogi Maandhan pension","te":"పీఎం శ్రమ యోగి మాన్‌ధన్ పింఛన్","hi":"पीएम श्रम योगी मानधन पेंशन"},
+   "what":{"en":"A pension after age 60 for workers who save a small monthly amount.","te":"నెలనెలా చిన్న మొత్తం కడితే 60 ఏళ్ల తర్వాత పింఛన్.","hi":"हर महीने थोड़ी बचत करने पर 60 साल के बाद पेंशन।"},
+   "rule":{"occ":["worker"],"minAge":18,"maxAge":40},"where":"csc","docs":["aadhaar","bank","mobile"]},
+
+  {"id":"suraksha",
+   "name":{"en":"PM Suraksha Bima accident insurance","te":"పీఎం సురక్షా బీమా ప్రమాద బీమా","hi":"पीएम सुरक्षा बीमा दुर्घटना बीमा"},
+   "what":{"en":"Very low-cost accident insurance linked to your bank account.","te":"బ్యాంకు ఖాతాకు అనుసంధానమైన చాలా తక్కువ ఖర్చు ప్రమాద బీమా.","hi":"बैंक खाते से जुड़ा बहुत सस्ता दुर्घटना बीमा।"},
+   "rule":{"minAge":18,"maxAge":70},"where":"bank","docs":["aadhaar","bank"]},
+
+  {"id":"ujjwala",
+   "name":{"en":"PM Ujjwala free gas connection","te":"పీఎం ఉజ్వల ఉచిత గ్యాస్ కనెక్షన్","hi":"पीएम उज्ज्वला मुफ़्त गैस कनेक्शन"},
+   "what":{"en":"Free LPG gas connection for women from poor households.","te":"పేద కుటుంబాల మహిళలకు ఉచిత ఎల్‌పీజీ గ్యాస్ కనెక్షన్.","hi":"गरीब परिवारों की महिलाओं को मुफ़्त एलपीजी कनेक्शन।"},
+   "rule":{"gender":"female","minAge":18,"income":true},"where":"gas","docs":["aadhaar","ration","bank"]},
+
+  {"id":"awas",
+   "name":{"en":"PM Awas Yojana housing help","te":"పీఎం ఆవాస్ యోజన ఇంటి సహాయం","hi":"पीएम आवास योजना"},
+   "what":{"en":"Help to build or buy a house for families without a proper house.","te":"సరైన ఇల్లు లేని కుటుంబాలకు ఇల్లు కట్టుకోవడానికి సహాయం.","hi":"पक्का घर न होने वाले परिवारों को घर बनाने में मदद।"},
+   "rule":{"minAge":18,"income":true},"where":"mandal","docs":["aadhaar","income","address"]}
+]
